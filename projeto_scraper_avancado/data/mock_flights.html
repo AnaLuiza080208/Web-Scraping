@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Resultados de Voos Falsos (Avançado)</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; background-color: #f4f4f4; }
+        .flight-card { border: 1px solid #ccc; border-radius: 8px; padding: 15px; margin-bottom: 15px; background: #fff; position: relative; }
+        .flight-card.featured { border-color: #0056b3; border-width: 2px; }
+        .airline { font-weight: bold; color: #333; font-size: 1.2em; }
+        .price-container { float: right; text-align: right; }
+        .price { font-size: 1.6em; color: #008000; font-weight: 700; }
+        .price-note { font-size: 0.8em; color: #777; }
+        .flight-details { margin: 15px 0; display: flex; justify-content: space-between; align-items: center; }
+        .segment { text-align: center; }
+        .segment .time { font-size: 1.3em; font-weight: 500; }
+        .segment .airport { color: #555; }
+        .arrow { font-size: 2em; color: #888; }
+        .flight-info { border-top: 1px dashed #eee; padding-top: 10px; }
+        .badge { position: absolute; top: -10px; left: 10px; background: #ffc107; padding: 5px 10px; border-radius: 5px; font-size: 0.9em; font-weight: bold; }
+        .baggage-info { margin-top: 10px; }
+        .baggage-info li { font-size: 0.9em; color: #444; }
+        .details-link { display: inline-block; margin-top: 10px; }
+        /* --- NOVA CLASSE --- */
+        .pet-info { font-size: 0.9em; color: #0056b3; margin-top: 8px; font-weight: 500; }
+    </style>
+</head>
+<body>
+    <h1>Voos Encontrados (GRU para SDU)</h1>
+    <div id="results-list">
+
+        <div class="flight-card" id="flight-101">
+            <span class="badge">Mais Barato</span>
+            <div class="price-container">
+                <div class="price">R$ 480,50</div>
+                <div class="price-note">preço final</div>
+            </div>
+            <h3 class="airline">Companhia Azul</h3>
+            
+            <div class="flight-details">
+                </div>
+
+            <div class="flight-info">
+                <span class="duration">Duração: 1h 05m</span> | 
+                <span class="stops">Direto</span>
+            </div>
+            
+            <ul class="baggage-info">
+                <li>Item pessoal</li>
+                <li>Bagagem de mão (10kg)</li>
+            </ul>
+            <div class="pet-info">🐾 Pet Friendly</div>
+            <a href="/details/101" class="details-link" data-tracking-id="track-azul-101">Ver detalhes</a>
+        </div>
+
+        <div class="flight-card" id="flight-102">
+            <div class="price-container">
+                <div class="price"> R$ 720,00 </div> <div class="price-note">taxas inclusas</div>
+            </div>
+            <h3 class="airline">Companhia GOL</h3>
+            
+            <div class="flight-details">
+                 </div>
+
+            <div class="flight-info">
+                <span class="duration">Duração: 4h 30m</span> | 
+                <span class="stops">1 parada (BSB)</span>
+            </div>
+            
+            <ul class="baggage-info">
+                <li>Item pessoal</li>
+            </ul>
+            <a href="/details/102" class="details-link" data-tracking-id="track-gol-102">Ver detalhes</a>
+        </div>
+
+        <div class="flight-card" id="flight-103">
+            <div class="price-container">
+                <div class="price">R$ 1.350,99</div>
+                <div class="price-note">preço final</div>
+            </div>
+            <h3 class="airline">Companhia LATAM</h3>
+            
+            <div class="flight-details">
+                 </div>
+
+            <div class="flight-info">
+                <span class="duration">Duração: 1h 00m</span> | 
+                <span class="stops">Direto</span>
+            </div>
+            
+             <div class="pet-info">🐾 Pet Friendly</div>
+            <a href="/details/103" class="details-link" data-tracking-id="track-latam-103">Ver detalhes</a>
+        </div>
+        
+        <div class="flight-card featured" id="flight-901">
+            </div>
+
+    </div>
+</body>
+</html>

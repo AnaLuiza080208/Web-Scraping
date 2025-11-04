@@ -1,0 +1,2 @@
+﻿id_voo,companhia,preco_limpo,preco_original,bagagem_incluida,horario_partida,aeroporto_partida,horario_chegada,aeroporto_chegada,selo_oferta,link_detalhes,tracking_id,aceita_pet
+flight-101,Companhia Azul,480.5,"R$ 480,50","Item pessoal, Bagagem de mão (10kg)",N/A,N/A,N/A,N/A,Mais Barato,/details/101,track-azul-101,Sim

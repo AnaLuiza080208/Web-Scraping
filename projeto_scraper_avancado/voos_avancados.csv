@@ -1,0 +1,4 @@
+﻿id_voo,companhia,preco_limpo,preco_original,bagagem_incluida,horario_partida,aeroporto_partida,horario_chegada,aeroporto_chegada,selo_oferta,link_detalhes,tracking_id
+flight-101,Companhia Azul,480.5,"R$ 480,50","Item pessoal, Bagagem de mão (10kg)",08:00,GRU,09:05,SDU,Mais Barato,/details/101,track-azul-101
+flight-102,Companhia GOL,720.0,"R$ 720,00",Item pessoal,10:00,GRU,14:30,SDU,N/A,/details/102,track-gol-102
+flight-103,Companhia LATAM,1350.99,"R$ 1.350,99",N/A,12:15,GRU,13:15,SDU,N/A,/details/103,track-latam-103
